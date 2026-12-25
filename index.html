@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purple Energies | Reiki and healing with Hetal Prajapati</title>
+<meta name="description" content="Online and in-person Reiki and healing sessions with Hetal Prajapati.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fbf9f6;--ink:#241530;--soft:#f0eaf3;--accent:#4a1d66;--on:#fff;--gold:#a8843f}
+@media(prefers-color-scheme:dark){:root{--bg:#170d20;--ink:#f3edf7;--soft:#251631;--accent:#dcc083;--on:#170d20;--gold:#dcc083}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 Lato,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);margin:.2em 0}h2{font-size:1.8rem;margin-top:0}
+.w{max-width:46rem;margin:auto;padding:0 1.25rem}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem;padding-top:1rem;padding-bottom:1rem}
+a{color:var(--accent)}nav b{margin-right:auto;font-family:'Cormorant Garamond',serif}
+header{text-align:center;padding:3rem 0 4rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:.8rem 1.4rem;border-radius:2rem;text-decoration:none;font-weight:700;margin:.3rem}
+section{padding:2.5rem 0}.tint{background:var(--soft)}
+ul.s{columns:2 14rem;padding-left:1.1rem}
+.slot{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--accent);padding:.8rem 0}
+footer{font-size:.9rem;padding:2rem 0}
+body{font-size:1.2rem;line-height:1.75}
+h1{font-weight:500;font-size:clamp(2.6rem,8vw,4.4rem)}h2{font-size:2.3rem;font-weight:600}
+header{padding:5rem 1.25rem 5.5rem;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--gold) 28%,transparent),transparent 65%)}
+section{padding:4rem 0}h2::after{content:"";display:block;width:3rem;height:2px;background:var(--gold);margin-top:.4rem}
+.btn,button{min-height:3.2rem;border:1px solid var(--gold);border-radius:.3rem;font:700 1.1rem Lato,sans-serif}
+button{width:100%;background:var(--accent);color:var(--on);cursor:pointer;margin-top:1.5rem}
+label{display:block;margin-top:1.1rem;font-weight:700}
+input,select,textarea{width:100%;padding:.8rem;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--accent);border-radius:.3rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<nav class="w"><b>Purple Energies</b><a href="#about">About</a><a href="#services">Services</a><a href="#times">Timings</a><a href="#contact">Book</a></nav>
+
+<header>
+  <h1>Unhurried healing, guided by Hetal Prajapati</h1>
+  <p>Reiki and healing sessions of about two hours, online or in person, to help you through difficulties and pain.</p>
+  <a class="btn" href="#contact">Book a session</a>
+</header>
+
+<section id="about" class="tint"><div class="w">
+  <h2>About Hetal</h2>
+  <p>Hetal is a Reiki Master and a healer certified in several techniques, built over years of focused learning and practice.</p>
+  <p>Her hope is that every person heals well, feels positive and satisfied, and carries that healing to their family.</p>
+</div></section>
+
+<section id="services"><div class="w">
+  <h2>Services</h2>
+  <ul class="s"><li>Usui Reiki (Reiki Amrit)</li><li>Hypnotherapy</li><li>Chakra balancing</li><li>Emotional Freedom Technique (EFT)</li><li>Meditation</li><li>Aura cleansing</li><li>Crystal healing</li><li>Tarot reading</li></ul>
+</div></section>
+
+<section id="times" class="tint"><div class="w">
+  <h2>Session timings</h2>
+  <div class="slot"><b>Wednesday</b><span>9:30 PM IST</span></div>
+  <div class="slot"><b>Saturday</b><span>2:00 PM and 6:00 PM IST</span></div>
+  <p>Each session takes about 2 hours.</p>
+  <h3>Before you book</h3>
+  <p>Fees, advance payment, arrival time and cancellation rules are shared with you when you book. We send a confirmation, and a reminder 2 days before your session.</p>
+</div></section>
+
+<section id="contact"><div class="w">
+  <h2>Book a session</h2>
+  <p>Fill in these details and press the button. WhatsApp opens with your message ready; press send there.</p>
+  <p id="place"></p>
+  <form id="book">
+    <label for="n">Your name</label><input id="n" required autocomplete="name">
+    <label for="m">How would you like to meet?</label><select id="m"><option>In person</option><option>Online</option></select>
+    <label for="t">Preferred time (IST)</label><select id="t"><option>Wednesday 9:30 PM</option><option>Saturday 2:00 PM</option><option>Saturday 6:00 PM</option></select>
+    <label for="q">Anything you would like Hetal to know (optional)</label><textarea id="q" rows="3"></textarea>
+    <button type="submit">Send booking request on WhatsApp</button>
+  </form>
+  <h3>Contact us</h3>
+  <p><a class="btn" href="https://wa.me/919904841284">WhatsApp +91 99048 41284</a></p>
+  <div id="links"></div>
+</div></section>
+
+<footer class="w">Healing sessions are a complementary wellbeing practice. They do not replace diagnosis or treatment by a doctor or mental health professional.</footer>
+
+<script>
+// FILL IN YOUR DETAILS HERE. Leave "" to hide an item.
+const SITE = {
+  email: "",
+  instagram: "",  // full profile link
+  location: ""    // e.g. area and city of the healing place
+};
+const items = [];
+if (SITE.email) items.push(["Email us", "mailto:" + SITE.email]);
+if (SITE.instagram) items.push(["Instagram", SITE.instagram]);
+if (items.length) {
+  const box = document.getElementById("links");
+  box.textContent = "";
+  for (const [label, url] of items) {
+    const a = document.createElement("a");
+    a.className = "btn"; a.href = url; a.textContent = label;
+    box.append(a);
+  }
+}
+if (SITE.location) document.getElementById("place").textContent = "In-person sessions: " + SITE.location;
+document.getElementById("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const msg = `Hello, I would like to book a session.\nName: ${v("n")}\nMode: ${v("m")}\nPreferred time: ${v("t")}` + (v("q") ? `\nNote: ${v("q")}` : "");
+  location.href = "https://wa.me/919904841284?text=" + encodeURIComponent(msg);
+});
+</script>
+</body>
+</html>
